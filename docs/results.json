@@ -1,6 +1,6 @@
 {
-  "base_date": "20261207",
-  "generated_at": "2026-12-07T11:43:45.734039+09:00",
+  "base_date": "20261208",
+  "generated_at": "2026-12-08T16:10:41.494152+09:00",
   "conditions": {
     "score_rules": [
       {
@@ -58,7 +58,7 @@
   },
   "kospi": {
     "scanned_count": 99,
-    "actual_data_date": "2026-12-07",
+    "actual_data_date": "2026-12-08",
     "strong_buy": [],
     "buy_candidate": [],
     "watch": [],
@@ -66,56 +66,13 @@
       {
         "code": "018260",
         "name": "삼성에스디에스",
-        "close": 266500.0,
-        "change_pct": 11.27,
-        "data_date": "2026-12-07",
-        "rsi": 70.94,
-        "disparity": 122.66,
-        "rvol": 3.73,
-        "turnover": 415556648000.0,
-        "score": 7,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RVOL>=2",
-            "points": 2
-          },
-          {
-            "label": "거래대금 증가",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": true,
-        "turnover_increase": true
-      },
-      {
-        "code": "064400",
-        "name": "LG씨엔에스",
-        "close": 88700.0,
-        "change_pct": 4.6,
-        "data_date": "2026-12-07",
-        "rsi": 62.2,
-        "disparity": 117.47,
-        "rvol": 2.5,
-        "turnover": 347874215300.0,
+        "close": 276000.0,
+        "change_pct": 3.56,
+        "data_date": "2026-12-08",
+        "rsi": 73.12,
+        "disparity": 125.74,
+        "rvol": 3.91,
+        "turnover": 522309300000.0,
         "score": 7,
         "tier": null,
         "matched": [
@@ -152,13 +109,13 @@
       {
         "code": "011200",
         "name": "HMM",
-        "close": 24400.0,
-        "change_pct": 4.95,
-        "data_date": "2026-12-07",
-        "rsi": 67.91,
-        "disparity": 110.34,
-        "rvol": 1.7,
-        "turnover": 50419306000.0,
+        "close": 24050.0,
+        "change_pct": -2.43,
+        "data_date": "2026-12-08",
+        "rsi": 62.69,
+        "disparity": 107.8,
+        "rvol": 1.25,
+        "turnover": 36240079200.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -189,16 +146,16 @@
         "turnover_increase": true
       },
       {
-        "code": "068270",
-        "name": "셀트리온",
-        "close": 217500.0,
-        "change_pct": 0.0,
-        "data_date": "2026-12-07",
-        "rsi": 58.81,
-        "disparity": 101.74,
-        "rvol": 0.49,
-        "turnover": 56889300000.0,
-        "score": 4,
+        "code": "086280",
+        "name": "현대글로비스",
+        "close": 214000.0,
+        "change_pct": 3.88,
+        "data_date": "2026-12-08",
+        "rsi": 60.67,
+        "disparity": 105.3,
+        "rvol": 1.21,
+        "turnover": 29295744000.0,
+        "score": 5,
         "tier": null,
         "matched": [
           {
@@ -212,6 +169,10 @@
           {
             "label": "MA60 상승",
             "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
           }
         ],
         "ma_aligned": true,
@@ -221,18 +182,205 @@
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "010130",
-        "name": "고려아연",
-        "close": 1006000.0,
-        "change_pct": 11.04,
-        "data_date": "2026-12-07",
-        "rsi": 67.51,
-        "disparity": 120.05,
-        "rvol": 2.37,
-        "turnover": 46200550000.0,
+        "code": "180640",
+        "name": "한진칼",
+        "close": 193500.0,
+        "change_pct": -9.79,
+        "data_date": "2026-12-08",
+        "rsi": 43.61,
+        "disparity": 84.15,
+        "rvol": 1.53,
+        "turnover": 141448693500.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": false,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "323410",
+        "name": "카카오뱅크",
+        "close": 22550.0,
+        "change_pct": -1.74,
+        "data_date": "2026-12-08",
+        "rsi": 61.02,
+        "disparity": 103.38,
+        "rvol": 1.05,
+        "turnover": 15703774900.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "064400",
+        "name": "LG씨엔에스",
+        "close": 89700.0,
+        "change_pct": 3.34,
+        "data_date": "2026-12-08",
+        "rsi": 63.06,
+        "disparity": 118.08,
+        "rvol": 1.52,
+        "turnover": 230942965500.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "105560",
+        "name": "KB금융",
+        "close": 154600.0,
+        "change_pct": 3.27,
+        "data_date": "2026-12-08",
+        "rsi": 54.1,
+        "disparity": 102.06,
+        "rvol": 1.05,
+        "turnover": 145834334600.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "006400",
+        "name": "삼성SDI",
+        "close": 473000.0,
+        "change_pct": 6.53,
+        "data_date": "2026-12-08",
+        "rsi": 51.39,
+        "disparity": 105.4,
+        "rvol": 1.35,
+        "turnover": 362704914000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "034730",
+        "name": "SK",
+        "close": 602000.0,
+        "change_pct": 1.52,
+        "data_date": "2026-12-08",
+        "rsi": 65.5,
+        "disparity": 119.52,
+        "rvol": 2.05,
+        "turnover": 217185948000.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -259,15 +407,50 @@
         "turnover_increase": true
       },
       {
-        "code": "017670",
-        "name": "SK텔레콤",
-        "close": 73600.0,
-        "change_pct": 4.25,
-        "data_date": "2026-12-07",
-        "rsi": 49.97,
-        "disparity": 99.63,
-        "rvol": 1.0,
-        "turnover": 95760003200.0,
+        "code": "068270",
+        "name": "셀트리온",
+        "close": 219000.0,
+        "change_pct": 0.69,
+        "data_date": "2026-12-08",
+        "rsi": 60.53,
+        "disparity": 102.1,
+        "rvol": 0.98,
+        "turnover": 109948950000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "012330",
+        "name": "현대모비스",
+        "close": 344500.0,
+        "change_pct": 0.0,
+        "data_date": "2026-12-08",
+        "rsi": 49.15,
+        "disparity": 100.01,
+        "rvol": 1.34,
+        "turnover": 114131816500.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -294,15 +477,85 @@
         "turnover_increase": true
       },
       {
-        "code": "180640",
-        "name": "한진칼",
-        "close": 218000.0,
-        "change_pct": -1.13,
-        "data_date": "2026-12-07",
-        "rsi": 50.06,
-        "disparity": 93.85,
-        "rvol": 0.59,
-        "turnover": 65692774000.0,
+        "code": "329180",
+        "name": "HD현대중공업",
+        "close": 260000.0,
+        "change_pct": 2.77,
+        "data_date": "2026-12-08",
+        "rsi": 44.39,
+        "disparity": 101.54,
+        "rvol": 1.08,
+        "turnover": 62440560000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "005490",
+        "name": "POSCO홀딩스",
+        "close": 289500.0,
+        "change_pct": 7.62,
+        "data_date": "2026-12-08",
+        "rsi": 61.24,
+        "disparity": 110.13,
+        "rvol": 3.12,
+        "turnover": 205968538500.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "028050",
+        "name": "삼성E&A",
+        "close": 68400.0,
+        "change_pct": 1.03,
+        "data_date": "2026-12-08",
+        "rsi": 63.66,
+        "disparity": 108.2,
+        "rvol": 0.71,
+        "turnover": 113560894800.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -329,15 +582,85 @@
         "turnover_increase": false
       },
       {
-        "code": "086280",
-        "name": "현대글로비스",
-        "close": 206500.0,
-        "change_pct": 0.98,
-        "data_date": "2026-12-07",
-        "rsi": 55.19,
-        "disparity": 102.03,
-        "rvol": 0.37,
-        "turnover": 8502844000.0,
+        "code": "267250",
+        "name": "HD현대",
+        "close": 156700.0,
+        "change_pct": 6.53,
+        "data_date": "2026-12-08",
+        "rsi": 66.65,
+        "disparity": 126.18,
+        "rvol": 3.45,
+        "turnover": 126232975700.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "078930",
+        "name": "GS",
+        "close": 92000.0,
+        "change_pct": 0.22,
+        "data_date": "2026-12-08",
+        "rsi": 63.89,
+        "disparity": 116.53,
+        "rvol": 2.23,
+        "turnover": 87890176000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "090430",
+        "name": "아모레퍼시픽",
+        "close": 141000.0,
+        "change_pct": -0.98,
+        "data_date": "2026-12-08",
+        "rsi": 55.5,
+        "disparity": 102.61,
+        "rvol": 0.64,
+        "turnover": 19359864000.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -364,16 +687,261 @@
         "turnover_increase": false
       },
       {
-        "code": "010140",
-        "name": "삼성중공업",
-        "close": 15460.0,
-        "change_pct": 0.13,
-        "data_date": "2026-12-07",
-        "rsi": 46.29,
-        "disparity": 99.13,
+        "code": "006260",
+        "name": "LS",
+        "close": 236500.0,
+        "change_pct": 2.16,
+        "data_date": "2026-12-08",
+        "rsi": 62.47,
+        "disparity": 126.08,
+        "rvol": 2.0,
+        "turnover": 79985482500.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "352820",
+        "name": "하이브",
+        "close": 169500.0,
+        "change_pct": -2.25,
+        "data_date": "2026-12-08",
+        "rsi": 47.56,
+        "disparity": 97.52,
+        "rvol": 0.68,
+        "turnover": 37859859000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "326030",
+        "name": "SK바이오팜",
+        "close": 91500.0,
+        "change_pct": -0.54,
+        "data_date": "2026-12-08",
+        "rsi": 56.97,
+        "disparity": 102.04,
         "rvol": 0.76,
-        "turnover": 46144791560.0,
+        "turnover": 15503028000.0,
         "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "128940",
+        "name": "한미약품",
+        "close": 446500.0,
+        "change_pct": -6.88,
+        "data_date": "2026-12-08",
+        "rsi": 45.52,
+        "disparity": 95.99,
+        "rvol": 1.91,
+        "turnover": 96268972000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "000880",
+        "name": "한화",
+        "close": 95700.0,
+        "change_pct": 2.79,
+        "data_date": "2026-12-08",
+        "rsi": 64.55,
+        "disparity": 126.84,
+        "rvol": 3.04,
+        "turnover": 47558880600.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "088980",
+        "name": "맥쿼리인프라",
+        "close": 9580.0,
+        "change_pct": -0.1,
+        "data_date": "2026-12-08",
+        "rsi": 43.37,
+        "disparity": 99.07,
+        "rvol": 1.46,
+        "turnover": 10190859120.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "004020",
+        "name": "현대제철",
+        "close": 31900.0,
+        "change_pct": 12.72,
+        "data_date": "2026-12-08",
+        "rsi": 66.31,
+        "disparity": 114.33,
+        "rvol": 6.01,
+        "turnover": 82778586000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "402340",
+        "name": "SK스퀘어",
+        "close": 773000.0,
+        "change_pct": 0.78,
+        "data_date": "2026-12-08",
+        "rsi": 49.11,
+        "disparity": 104.6,
+        "rvol": 1.04,
+        "turnover": 511436898000.0,
+        "score": 3,
         "tier": null,
         "matched": [
           {
@@ -385,8 +953,8 @@
             "points": 1
           },
           {
-            "label": "이격도 저점->상승",
-            "points": 2
+            "label": "거래대금 증가",
+            "points": 1
           }
         ],
         "ma_aligned": false,
@@ -394,56 +962,21 @@
         "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "028050",
-        "name": "삼성E&A",
-        "close": 68100.0,
-        "change_pct": 1.49,
-        "data_date": "2026-12-07",
-        "rsi": 63.7,
-        "disparity": 108.08,
-        "rvol": 0.44,
-        "turnover": 69069880200.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "003490",
-        "name": "대한항공",
-        "close": 32100.0,
-        "change_pct": 3.72,
-        "data_date": "2026-12-07",
-        "rsi": 59.19,
-        "disparity": 102.6,
-        "rvol": 0.63,
-        "turnover": 50466336000.0,
-        "score": 4,
+        "code": "307950",
+        "name": "현대오토에버",
+        "close": 404000.0,
+        "change_pct": 7.59,
+        "data_date": "2026-12-08",
+        "rsi": 62.35,
+        "disparity": 118.96,
+        "rvol": 1.41,
+        "turnover": 61927948000.0,
+        "score": 3,
         "tier": null,
         "matched": [
           {
@@ -455,8 +988,8 @@
             "points": 1
           },
           {
-            "label": "이격도 저점->상승",
-            "points": 2
+            "label": "거래대금 증가",
+            "points": 1
           }
         ],
         "ma_aligned": false,
@@ -464,160 +997,20 @@
         "ma_long_rising": true,
         "rsi_zone": false,
         "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "323410",
-        "name": "카카오뱅크",
-        "close": 23000.0,
-        "change_pct": 1.32,
-        "data_date": "2026-12-07",
-        "rsi": 67.7,
-        "disparity": 105.94,
-        "rvol": 0.37,
-        "turnover": 5499346000.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "090430",
-        "name": "아모레퍼시픽",
-        "close": 143700.0,
-        "change_pct": 3.16,
-        "data_date": "2026-12-07",
-        "rsi": 57.92,
-        "disparity": 104.99,
-        "rvol": 0.55,
-        "turnover": 16553090400.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "326030",
-        "name": "SK바이오팜",
-        "close": 91800.0,
-        "change_pct": 1.66,
-        "data_date": "2026-12-07",
-        "rsi": 57.09,
-        "disparity": 102.62,
-        "rvol": 0.46,
-        "turnover": 9561796200.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "012750",
-        "name": "에스원",
-        "close": 110900.0,
-        "change_pct": 3.94,
-        "data_date": "2026-12-07",
-        "rsi": 72.58,
-        "disparity": 107.5,
-        "rvol": 0.88,
-        "turnover": 8015186600.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "034020",
-        "name": "두산에너빌리티",
-        "close": 49600.0,
-        "change_pct": -1.78,
-        "data_date": "2026-12-07",
-        "rsi": 49.92,
-        "disparity": 109.34,
-        "rvol": 1.14,
-        "turnover": 151793310400.0,
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스",
+        "close": 424500.0,
+        "change_pct": -2.75,
+        "data_date": "2026-12-08",
+        "rsi": 49.47,
+        "disparity": 107.29,
+        "rvol": 0.96,
+        "turnover": 59572632000.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -646,13 +1039,48 @@
       {
         "code": "000150",
         "name": "두산",
-        "close": 638000.0,
-        "change_pct": -5.34,
-        "data_date": "2026-12-07",
-        "rsi": 45.32,
-        "disparity": 104.58,
-        "rvol": 1.25,
-        "turnover": 126707438000.0,
+        "close": 648000.0,
+        "change_pct": 0.78,
+        "data_date": "2026-12-08",
+        "rsi": 46.0,
+        "disparity": 105.99,
+        "rvol": 0.99,
+        "turnover": 99259992000.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "003230",
+        "name": "삼양식품",
+        "close": 1216000.0,
+        "change_pct": -3.11,
+        "data_date": "2026-12-08",
+        "rsi": 46.14,
+        "disparity": 96.48,
+        "rvol": 1.39,
+        "turnover": 81011136000.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -681,13 +1109,13 @@
       {
         "code": "000500",
         "name": "가온전선",
-        "close": 257000.0,
-        "change_pct": -0.58,
-        "data_date": "2026-12-07",
-        "rsi": 57.55,
-        "disparity": 113.45,
-        "rvol": 1.25,
-        "turnover": 44353317000.0,
+        "close": 268500.0,
+        "change_pct": 1.51,
+        "data_date": "2026-12-08",
+        "rsi": 59.27,
+        "disparity": 116.67,
+        "rvol": 1.43,
+        "turnover": 52148875500.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -714,46 +1142,15 @@
         "turnover_increase": true
       },
       {
-        "code": "035420",
-        "name": "NAVER",
-        "close": 162200.0,
-        "change_pct": -0.25,
-        "data_date": "2026-12-07",
-        "rsi": 42.67,
-        "disparity": 96.65,
-        "rvol": 0.51,
-        "turnover": 68999880000.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "316140",
-        "name": "우리금융지주",
-        "close": 31800.0,
-        "change_pct": 0.95,
-        "data_date": "2026-12-07",
-        "rsi": 52.04,
-        "disparity": 100.49,
-        "rvol": 0.44,
-        "turnover": 22402909200.0,
+        "code": "000100",
+        "name": "유한양행",
+        "close": 78500.0,
+        "change_pct": 1.03,
+        "data_date": "2026-12-08",
+        "rsi": 47.48,
+        "disparity": 98.02,
+        "rvol": 1.26,
+        "turnover": 23061730000.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -762,29 +1159,68 @@
             "points": 1
           },
           {
-            "label": "이격도 저점->상승",
-            "points": 2
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": false,
+        "rsi_zone": true,
         "rsi_upcross": false,
-        "disparity_bottom_turn": true,
+        "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "015760",
-        "name": "한국전력",
-        "close": 25900.0,
-        "change_pct": 0.97,
-        "data_date": "2026-12-07",
-        "rsi": 42.21,
-        "disparity": 97.65,
-        "rvol": 0.46,
-        "turnover": 21009354800.0,
+        "code": "377300",
+        "name": "카카오페이",
+        "close": 34250.0,
+        "change_pct": -0.44,
+        "data_date": "2026-12-08",
+        "rsi": 49.91,
+        "disparity": 101.53,
+        "rvol": 1.38,
+        "turnover": 8626650250.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "373220",
+        "name": "LG에너지솔루션",
+        "close": 324000.0,
+        "change_pct": 6.4,
+        "data_date": "2026-12-08",
+        "rsi": 49.38,
+        "disparity": 103.3,
+        "rvol": 0.76,
+        "turnover": 165636900000.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -807,170 +1243,15 @@
         "turnover_increase": false
       },
       {
-        "code": "096770",
-        "name": "SK이노베이션",
-        "close": 97100.0,
-        "change_pct": 1.78,
-        "data_date": "2026-12-07",
-        "rsi": 38.94,
-        "disparity": 97.56,
-        "rvol": 0.41,
-        "turnover": 18214212200.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "024110",
-        "name": "기업은행",
-        "close": 18910.0,
-        "change_pct": 0.21,
-        "data_date": "2026-12-07",
-        "rsi": 45.74,
-        "disparity": 99.83,
-        "rvol": 0.62,
-        "turnover": 9561557850.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "035720",
-        "name": "카카오",
-        "close": 30900.0,
-        "change_pct": 0.82,
-        "data_date": "2026-12-07",
-        "rsi": 48.27,
-        "disparity": 99.11,
-        "rvol": 0.52,
-        "turnover": 22107126900.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "010950",
-        "name": "S-Oil",
-        "close": 101500.0,
-        "change_pct": 1.7,
-        "data_date": "2026-12-07",
-        "rsi": 39.48,
-        "disparity": 100.45,
-        "rvol": 0.32,
-        "turnover": 8864604000.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "003230",
-        "name": "삼양식품",
-        "close": 1262000.0,
+        "code": "005930",
+        "name": "삼성전자",
+        "close": 187300.0,
         "change_pct": 0.64,
-        "data_date": "2026-12-07",
-        "rsi": 51.25,
-        "disparity": 100.21,
-        "rvol": 0.58,
-        "turnover": 34169912000.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "259960",
-        "name": "크래프톤",
-        "close": 195500.0,
-        "change_pct": 0.67,
-        "data_date": "2026-12-07",
-        "rsi": 45.46,
-        "disparity": 97.55,
-        "rvol": 0.41,
-        "turnover": 8963088500.0,
+        "data_date": "2026-12-08",
+        "rsi": 44.16,
+        "disparity": 98.41,
+        "rvol": 0.95,
+        "turnover": 3106644519900.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -993,77 +1274,15 @@
         "turnover_increase": false
       },
       {
-        "code": "352820",
-        "name": "하이브",
-        "close": 174300.0,
-        "change_pct": -1.36,
-        "data_date": "2026-12-07",
-        "rsi": 51.06,
-        "disparity": 101.01,
-        "rvol": 0.29,
-        "turnover": 16375659300.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "161390",
-        "name": "한국타이어앤테크놀로지",
-        "close": 57600.0,
-        "change_pct": 2.49,
-        "data_date": "2026-12-07",
-        "rsi": 41.5,
-        "disparity": 95.33,
-        "rvol": 0.57,
-        "turnover": 10493740800.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "128940",
-        "name": "한미약품",
-        "close": 475000.0,
-        "change_pct": -0.31,
-        "data_date": "2026-12-07",
-        "rsi": 53.6,
-        "disparity": 101.7,
-        "rvol": 0.34,
-        "turnover": 17379300000.0,
+        "code": "003490",
+        "name": "대한항공",
+        "close": 31600.0,
+        "change_pct": -1.86,
+        "data_date": "2026-12-08",
+        "rsi": 55.87,
+        "disparity": 101.14,
+        "rvol": 0.75,
+        "turnover": 50962742000.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -1086,20 +1305,20 @@
         "turnover_increase": false
       },
       {
-        "code": "241560",
-        "name": "두산밥캣",
-        "close": 48550.0,
-        "change_pct": 1.25,
-        "data_date": "2026-12-07",
-        "rsi": 42.59,
-        "disparity": 96.69,
-        "rvol": 0.41,
-        "turnover": 4190156300.0,
+        "code": "007660",
+        "name": "이수페타시스",
+        "close": 80100.0,
+        "change_pct": 4.03,
+        "data_date": "2026-12-08",
+        "rsi": 50.1,
+        "disparity": 103.2,
+        "rvol": 0.73,
+        "turnover": 72855275400.0,
         "score": 3,
         "tier": null,
         "matched": [
           {
-            "label": "RSI 35~50",
+            "label": "MA20 상승",
             "points": 1
           },
           {
@@ -1108,86 +1327,55 @@
           }
         ],
         "ma_aligned": false,
-        "ma_mid_rising": false,
+        "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": true,
         "rvol_high": false,
         "turnover_increase": false
       },
       {
-        "code": "402340",
-        "name": "SK스퀘어",
-        "close": 775000.0,
-        "change_pct": -3.37,
-        "data_date": "2026-12-07",
-        "rsi": 49.61,
-        "disparity": 104.99,
-        "rvol": 0.67,
-        "turnover": 328401600000.0,
+        "code": "207940",
+        "name": "삼성바이오로직스",
+        "close": 1356000.0,
+        "change_pct": 1.5,
+        "data_date": "2026-12-08",
+        "rsi": 47.73,
+        "disparity": 100.12,
+        "rvol": 1.19,
+        "turnover": 96876708000.0,
         "score": 2,
         "tier": null,
         "matched": [
           {
-            "label": "MA20 상승",
+            "label": "RSI 35~50",
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
-        "ma_mid_rising": true,
+        "ma_mid_rising": false,
         "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "005935",
-        "name": "삼성전자우",
-        "close": 155200.0,
-        "change_pct": -2.08,
-        "data_date": "2026-12-07",
-        "rsi": 47.89,
-        "disparity": 100.53,
-        "rvol": 0.5,
-        "turnover": 326390876800.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "009150",
         "name": "삼성전기",
-        "close": 962000.0,
-        "change_pct": -1.94,
-        "data_date": "2026-12-07",
-        "rsi": 50.47,
-        "disparity": 110.74,
-        "rvol": 1.01,
-        "turnover": 934103924000.0,
+        "close": 969000.0,
+        "change_pct": 1.15,
+        "data_date": "2026-12-08",
+        "rsi": 50.83,
+        "disparity": 110.94,
+        "rvol": 1.26,
+        "turnover": 1194683976000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1210,46 +1398,15 @@
         "turnover_increase": true
       },
       {
-        "code": "005380",
-        "name": "현대차",
-        "close": 269000.0,
-        "change_pct": -0.74,
-        "data_date": "2026-12-07",
-        "rsi": 45.09,
-        "disparity": 100.47,
-        "rvol": 0.62,
-        "turnover": 77431381000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
         "code": "000660",
         "name": "SK하이닉스",
-        "close": 1236000.0,
-        "change_pct": -2.52,
-        "data_date": "2026-12-07",
-        "rsi": 49.53,
-        "disparity": 104.46,
-        "rvol": 0.72,
-        "turnover": 3460361220000.0,
+        "close": 1268000.0,
+        "change_pct": 3.34,
+        "data_date": "2026-12-08",
+        "rsi": 50.96,
+        "disparity": 106.89,
+        "rvol": 1.09,
+        "turnover": 5461584124000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1258,29 +1415,29 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "329180",
-        "name": "HD현대중공업",
-        "close": 254500.0,
-        "change_pct": -0.2,
-        "data_date": "2026-12-07",
-        "rsi": 41.82,
-        "disparity": 99.28,
-        "rvol": 0.81,
-        "turnover": 46247485500.0,
+        "code": "028260",
+        "name": "삼성물산",
+        "close": 314000.0,
+        "change_pct": 4.32,
+        "data_date": "2026-12-08",
+        "rsi": 60.87,
+        "disparity": 114.08,
+        "rvol": 1.83,
+        "turnover": 168412330000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1289,29 +1446,29 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "006400",
-        "name": "삼성SDI",
-        "close": 442500.0,
-        "change_pct": -2.75,
-        "data_date": "2026-12-07",
-        "rsi": 46.61,
-        "disparity": 98.88,
-        "rvol": 0.72,
-        "turnover": 180905505000.0,
+        "code": "055550",
+        "name": "신한지주",
+        "close": 91400.0,
+        "change_pct": 2.7,
+        "data_date": "2026-12-08",
+        "rsi": 58.88,
+        "disparity": 105.21,
+        "rvol": 1.06,
+        "turnover": 86783386000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1320,29 +1477,29 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "012330",
-        "name": "현대모비스",
-        "close": 344000.0,
-        "change_pct": -0.29,
-        "data_date": "2026-12-07",
-        "rsi": 48.67,
-        "disparity": 99.83,
-        "rvol": 0.59,
-        "turnover": 48152432000.0,
+        "code": "034020",
+        "name": "두산에너빌리티",
+        "close": 50000.0,
+        "change_pct": 0.1,
+        "data_date": "2026-12-08",
+        "rsi": 50.77,
+        "disparity": 109.78,
+        "rvol": 1.12,
+        "turnover": 147138300000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1351,29 +1508,60 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "066570",
-        "name": "LG전자",
-        "close": 152600.0,
-        "change_pct": -0.91,
-        "data_date": "2026-12-07",
-        "rsi": 52.33,
-        "disparity": 108.12,
-        "rvol": 1.17,
-        "turnover": 123942177800.0,
+        "code": "086790",
+        "name": "하나금융지주",
+        "close": 126500.0,
+        "change_pct": 2.35,
+        "data_date": "2026-12-08",
+        "rsi": 60.16,
+        "disparity": 103.53,
+        "rvol": 1.14,
+        "turnover": 106868085500.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "316140",
+        "name": "우리금융지주",
+        "close": 33200.0,
+        "change_pct": 4.08,
+        "data_date": "2026-12-08",
+        "rsi": 63.73,
+        "disparity": 104.56,
+        "rvol": 1.99,
+        "turnover": 113081192000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1398,13 +1586,44 @@
       {
         "code": "010120",
         "name": "LS ELECTRIC",
-        "close": 156300.0,
-        "change_pct": -2.68,
-        "data_date": "2026-12-07",
-        "rsi": 58.11,
-        "disparity": 122.18,
-        "rvol": 1.22,
-        "turnover": 149130050100.0,
+        "close": 154600.0,
+        "change_pct": -0.9,
+        "data_date": "2026-12-08",
+        "rsi": 56.43,
+        "disparity": 119.24,
+        "rvol": 1.27,
+        "turnover": 156944972800.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "010130",
+        "name": "고려아연",
+        "close": 1011000.0,
+        "change_pct": -0.88,
+        "data_date": "2026-12-08",
+        "rsi": 67.08,
+        "disparity": 120.16,
+        "rvol": 1.93,
+        "turnover": 41875620000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1429,13 +1648,13 @@
       {
         "code": "298040",
         "name": "효성중공업",
-        "close": 2215000.0,
-        "change_pct": -0.09,
-        "data_date": "2026-12-07",
-        "rsi": 60.04,
-        "disparity": 120.61,
-        "rvol": 1.2,
-        "turnover": 147357305000.0,
+        "close": 2214000.0,
+        "change_pct": -0.72,
+        "data_date": "2026-12-08",
+        "rsi": 59.31,
+        "disparity": 118.9,
+        "rvol": 1.3,
+        "turnover": 159102468000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1458,46 +1677,77 @@
         "turnover_increase": true
       },
       {
-        "code": "033780",
-        "name": "KT&G",
-        "close": 170200.0,
-        "change_pct": -0.12,
-        "data_date": "2026-12-07",
-        "rsi": 35.38,
-        "disparity": 96.16,
-        "rvol": 0.42,
-        "turnover": 25873633800.0,
+        "code": "267260",
+        "name": "HD현대일렉트릭",
+        "close": 550000.0,
+        "change_pct": -2.48,
+        "data_date": "2026-12-08",
+        "rsi": 60.83,
+        "disparity": 123.99,
+        "rvol": 1.4,
+        "turnover": 158169000000.0,
         "score": 2,
         "tier": null,
         "matched": [
           {
-            "label": "MA60 상승",
+            "label": "MA20 상승",
             "points": 1
           },
           {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "015760",
+        "name": "한국전력",
+        "close": 26700.0,
+        "change_pct": 2.89,
+        "data_date": "2026-12-08",
+        "rsi": 47.46,
+        "disparity": 101.4,
+        "rvol": 1.36,
+        "turnover": 65706270300.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
             "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": false,
-        "ma_long_rising": true,
+        "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
-        "code": "267260",
-        "name": "HD현대일렉트릭",
-        "close": 555500.0,
-        "change_pct": 1.37,
-        "data_date": "2026-12-07",
-        "rsi": 63.24,
-        "disparity": 127.63,
-        "rvol": 0.91,
-        "turnover": 103412435500.0,
+        "code": "051910",
+        "name": "LG화학",
+        "close": 246000.0,
+        "change_pct": 9.09,
+        "data_date": "2026-12-08",
+        "rsi": 60.03,
+        "disparity": 111.53,
+        "rvol": 1.83,
+        "turnover": 86506884000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1520,15 +1770,15 @@
         "turnover_increase": true
       },
       {
-        "code": "042700",
-        "name": "한미반도체",
-        "close": 168100.0,
-        "change_pct": -1.23,
-        "data_date": "2026-12-07",
-        "rsi": 47.18,
-        "disparity": 100.48,
-        "rvol": 0.68,
-        "turnover": 74651697100.0,
+        "code": "003670",
+        "name": "포스코퓨처엠",
+        "close": 187300.0,
+        "change_pct": 7.34,
+        "data_date": "2026-12-08",
+        "rsi": 57.31,
+        "disparity": 108.56,
+        "rvol": 1.9,
+        "turnover": 96957343400.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1537,29 +1787,60 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "096770",
+        "name": "SK이노베이션",
+        "close": 99700.0,
+        "change_pct": 2.47,
+        "data_date": "2026-12-08",
+        "rsi": 43.09,
+        "disparity": 100.66,
+        "rvol": 1.2,
+        "turnover": 55602191500.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "003550",
         "name": "LG",
-        "close": 103800.0,
-        "change_pct": 7.68,
-        "data_date": "2026-12-07",
-        "rsi": 66.07,
-        "disparity": 113.79,
-        "rvol": 1.19,
-        "turnover": 29290803000.0,
+        "close": 108500.0,
+        "change_pct": 3.73,
+        "data_date": "2026-12-08",
+        "rsi": 70.91,
+        "disparity": 117.72,
+        "rvol": 1.91,
+        "turnover": 57967861000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1582,15 +1863,15 @@
         "turnover_increase": true
       },
       {
-        "code": "267250",
-        "name": "HD현대",
-        "close": 140100.0,
-        "change_pct": 8.19,
-        "data_date": "2026-12-07",
-        "rsi": 57.42,
-        "disparity": 114.5,
-        "rvol": 0.93,
-        "turnover": 24478972500.0,
+        "code": "024110",
+        "name": "기업은행",
+        "close": 19250.0,
+        "change_pct": 1.16,
+        "data_date": "2026-12-08",
+        "rsi": 54.91,
+        "disparity": 101.55,
+        "rvol": 1.34,
+        "turnover": 22493682750.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1613,15 +1894,170 @@
         "turnover_increase": true
       },
       {
-        "code": "078930",
-        "name": "GS",
-        "close": 91300.0,
-        "change_pct": 14.12,
-        "data_date": "2026-12-07",
-        "rsi": 62.27,
-        "disparity": 116.34,
-        "rvol": 1.25,
-        "turnover": 43264057100.0,
+        "code": "006800",
+        "name": "미래에셋증권",
+        "close": 25900.0,
+        "change_pct": 2.37,
+        "data_date": "2026-12-08",
+        "rsi": 57.26,
+        "disparity": 116.28,
+        "rvol": 1.07,
+        "turnover": 48363147700.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "005830",
+        "name": "DB손해보험",
+        "close": 175100.0,
+        "change_pct": 2.1,
+        "data_date": "2026-12-08",
+        "rsi": 57.27,
+        "disparity": 105.78,
+        "rvol": 0.98,
+        "turnover": 35448819900.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "030200",
+        "name": "KT",
+        "close": 45500.0,
+        "change_pct": 0.33,
+        "data_date": "2026-12-08",
+        "rsi": 43.29,
+        "disparity": 97.1,
+        "rvol": 1.17,
+        "turnover": 28736708000.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "047810",
+        "name": "한국항공우주",
+        "close": 109100.0,
+        "change_pct": 0.0,
+        "data_date": "2026-12-08",
+        "rsi": 53.66,
+        "disparity": 104.27,
+        "rvol": 1.07,
+        "turnover": 27749803200.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "047050",
+        "name": "포스코인터내셔널",
+        "close": 55700.0,
+        "change_pct": 3.92,
+        "data_date": "2026-12-08",
+        "rsi": 67.12,
+        "disparity": 113.39,
+        "rvol": 1.82,
+        "turnover": 35124865600.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "071050",
+        "name": "한국금융지주",
+        "close": 153100.0,
+        "change_pct": -1.1,
+        "data_date": "2026-12-08",
+        "rsi": 57.41,
+        "disparity": 111.89,
+        "rvol": 1.43,
+        "turnover": 55056444100.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1646,75 +2082,44 @@
       {
         "code": "064350",
         "name": "현대로템",
-        "close": 70200.0,
-        "change_pct": -0.14,
-        "data_date": "2026-12-07",
-        "rsi": 48.07,
-        "disparity": 105.18,
-        "rvol": 0.5,
-        "turnover": 14647861800.0,
+        "close": 69200.0,
+        "change_pct": -1.56,
+        "data_date": "2026-12-08",
+        "rsi": 46.56,
+        "disparity": 103.92,
+        "rvol": 1.0,
+        "turnover": 29945123600.0,
         "score": 2,
         "tier": null,
         "matched": [
           {
-            "label": "MA20 상승",
+            "label": "RSI 35~50",
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
-        "ma_mid_rising": true,
+        "ma_mid_rising": false,
         "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "011070",
         "name": "LG이노텍",
-        "close": 311000.0,
-        "change_pct": -0.96,
-        "data_date": "2026-12-07",
-        "rsi": 49.17,
-        "disparity": 107.88,
-        "rvol": 0.83,
-        "turnover": 46061277000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "006260",
-        "name": "LS",
-        "close": 231000.0,
-        "change_pct": 6.7,
-        "data_date": "2026-12-07",
-        "rsi": 61.49,
-        "disparity": 124.93,
-        "rvol": 1.13,
-        "turnover": 40566603000.0,
+        "close": 316000.0,
+        "change_pct": 0.64,
+        "data_date": "2026-12-08",
+        "rsi": 50.29,
+        "disparity": 108.82,
+        "rvol": 0.99,
+        "turnover": 56921712000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1739,13 +2144,13 @@
       {
         "code": "021240",
         "name": "코웨이",
-        "close": 101900.0,
-        "change_pct": 2.41,
-        "data_date": "2026-12-07",
-        "rsi": 50.45,
-        "disparity": 100.47,
-        "rvol": 0.25,
-        "turnover": 3993359100.0,
+        "close": 101600.0,
+        "change_pct": -1.07,
+        "data_date": "2026-12-08",
+        "rsi": 50.35,
+        "disparity": 100.05,
+        "rvol": 0.81,
+        "turnover": 12486436800.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1770,13 +2175,13 @@
       {
         "code": "032640",
         "name": "LG유플러스",
-        "close": 15740.0,
-        "change_pct": 6.86,
-        "data_date": "2026-12-07",
-        "rsi": 59.05,
-        "disparity": 104.15,
-        "rvol": 1.01,
-        "turnover": 17089327240.0,
+        "close": 15860.0,
+        "change_pct": 0.63,
+        "data_date": "2026-12-08",
+        "rsi": 60.62,
+        "disparity": 104.93,
+        "rvol": 1.12,
+        "turnover": 19397747460.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1799,46 +2204,15 @@
         "turnover_increase": true
       },
       {
-        "code": "007660",
-        "name": "이수페타시스",
-        "close": 76300.0,
-        "change_pct": -2.3,
-        "data_date": "2026-12-07",
-        "rsi": 47.52,
-        "disparity": 99.1,
-        "rvol": 0.49,
-        "turnover": 45607180500.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
         "code": "005387",
         "name": "현대차2우B",
-        "close": 145200.0,
-        "change_pct": -1.69,
-        "data_date": "2026-12-07",
-        "rsi": 43.81,
-        "disparity": 99.4,
-        "rvol": 0.34,
-        "turnover": 6555925200.0,
+        "close": 145500.0,
+        "change_pct": -0.07,
+        "data_date": "2026-12-08",
+        "rsi": 43.73,
+        "disparity": 99.59,
+        "rvol": 0.45,
+        "turnover": 8641681500.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1861,15 +2235,46 @@
         "turnover_increase": false
       },
       {
-        "code": "062040",
-        "name": "산일전기",
-        "close": 134500.0,
-        "change_pct": -2.39,
-        "data_date": "2026-12-07",
-        "rsi": 52.4,
-        "disparity": 113.34,
-        "rvol": 1.13,
-        "turnover": 51786535000.0,
+        "code": "029780",
+        "name": "삼성카드",
+        "close": 43450.0,
+        "change_pct": 0.58,
+        "data_date": "2026-12-08",
+        "rsi": 59.97,
+        "disparity": 103.9,
+        "rvol": 1.46,
+        "turnover": 5413087900.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "271560",
+        "name": "오리온",
+        "close": 117000.0,
+        "change_pct": 0.26,
+        "data_date": "2026-12-08",
+        "rsi": 56.11,
+        "disparity": 101.74,
+        "rvol": 1.14,
+        "turnover": 11537838000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -1895,21 +2300,107 @@
   },
   "kosdaq": {
     "scanned_count": 99,
-    "actual_data_date": "2026-12-07",
+    "actual_data_date": "2026-12-08",
     "strong_buy": [],
     "buy_candidate": [],
     "watch": [],
     "condition_2plus": [
       {
+        "code": "068760",
+        "name": "셀트리온제약",
+        "close": 41150.0,
+        "change_pct": 1.73,
+        "data_date": "2026-12-08",
+        "rsi": 52.48,
+        "disparity": 99.81,
+        "rvol": 1.13,
+        "turnover": 3888510400.0,
+        "score": 7,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "232140",
+        "name": "와이씨",
+        "close": 13920.0,
+        "change_pct": 1.31,
+        "data_date": "2026-12-08",
+        "rsi": 49.41,
+        "disparity": 98.0,
+        "rvol": 0.3,
+        "turnover": 7473996000.0,
+        "score": 7,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
         "code": "065350",
         "name": "신성델타테크",
-        "close": 39850.0,
-        "change_pct": -6.24,
-        "data_date": "2026-12-07",
-        "rsi": 67.62,
-        "disparity": 127.77,
-        "rvol": 9.65,
-        "turnover": 129661419450.0,
+        "close": 41200.0,
+        "change_pct": -0.72,
+        "data_date": "2026-12-08",
+        "rsi": 71.32,
+        "disparity": 129.09,
+        "rvol": 5.46,
+        "turnover": 72558432400.0,
         "score": 7,
         "tier": null,
         "matched": [
@@ -1944,15 +2435,179 @@
         "turnover_increase": true
       },
       {
+        "code": "032500",
+        "name": "케이엠더블유",
+        "close": 24000.0,
+        "change_pct": 7.14,
+        "data_date": "2026-12-08",
+        "rsi": 59.4,
+        "disparity": 112.39,
+        "rvol": 2.07,
+        "turnover": 18377928000.0,
+        "score": 7,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "253450",
+        "name": "스튜디오드래곤",
+        "close": 28450.0,
+        "change_pct": -7.93,
+        "data_date": "2026-12-08",
+        "rsi": 48.9,
+        "disparity": 95.93,
+        "rvol": 1.39,
+        "turnover": 16755115400.0,
+        "score": 6,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "007390",
+        "name": "네이처셀",
+        "close": 21050.0,
+        "change_pct": 4.73,
+        "data_date": "2026-12-08",
+        "rsi": 46.85,
+        "disparity": 99.38,
+        "rvol": 2.26,
+        "turnover": 13146651200.0,
+        "score": 6,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "222800",
+        "name": "심텍",
+        "close": 108100.0,
+        "change_pct": 1.79,
+        "data_date": "2026-12-08",
+        "rsi": 46.67,
+        "disparity": 97.31,
+        "rvol": 1.13,
+        "turnover": 133754075800.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
         "code": "277810",
         "name": "레인보우로보틱스",
-        "close": 523000.0,
-        "change_pct": 1.95,
-        "data_date": "2026-12-07",
-        "rsi": 59.32,
-        "disparity": 116.11,
-        "rvol": 1.62,
-        "turnover": 192611486000.0,
+        "close": 518000.0,
+        "change_pct": -0.77,
+        "data_date": "2026-12-08",
+        "rsi": 58.16,
+        "disparity": 112.54,
+        "rvol": 1.85,
+        "turnover": 227078250000.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -1983,54 +2638,15 @@
         "turnover_increase": true
       },
       {
-        "code": "030530",
-        "name": "원익홀딩스",
-        "close": 28900.0,
-        "change_pct": 1.58,
-        "data_date": "2026-12-07",
-        "rsi": 48.42,
-        "disparity": 93.36,
-        "rvol": 0.39,
-        "turnover": 51686783000.0,
-        "score": 5,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "이격도 저점->상승",
-            "points": 2
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": true,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "058610",
-        "name": "에스피지",
-        "close": 96000.0,
-        "change_pct": 6.67,
-        "data_date": "2026-12-07",
-        "rsi": 57.66,
-        "disparity": 114.97,
-        "rvol": 3.71,
-        "turnover": 178173504000.0,
+        "code": "310210",
+        "name": "보로노이",
+        "close": 175700.0,
+        "change_pct": 10.16,
+        "data_date": "2026-12-08",
+        "rsi": 71.13,
+        "disparity": 137.69,
+        "rvol": 2.48,
+        "turnover": 51996130900.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2061,15 +2677,171 @@
         "turnover_increase": true
       },
       {
+        "code": "031980",
+        "name": "피에스케이홀딩스",
+        "close": 133300.0,
+        "change_pct": 0.68,
+        "data_date": "2026-12-08",
+        "rsi": 45.77,
+        "disparity": 98.37,
+        "rvol": 1.28,
+        "turnover": 34247036100.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "226950",
+        "name": "올릭스",
+        "close": 102300.0,
+        "change_pct": -0.78,
+        "data_date": "2026-12-08",
+        "rsi": 55.48,
+        "disparity": 111.64,
+        "rvol": 3.48,
+        "turnover": 92566461900.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "058610",
+        "name": "에스피지",
+        "close": 101600.0,
+        "change_pct": 4.74,
+        "data_date": "2026-12-08",
+        "rsi": 61.08,
+        "disparity": 119.53,
+        "rvol": 3.34,
+        "turnover": 179683054400.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "041510",
+        "name": "에스엠",
+        "close": 88000.0,
+        "change_pct": -2.33,
+        "data_date": "2026-12-08",
+        "rsi": 48.11,
+        "disparity": 96.4,
+        "rvol": 0.63,
+        "turnover": 15669544000.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
         "code": "053800",
         "name": "안랩",
-        "close": 179100.0,
-        "change_pct": 7.63,
-        "data_date": "2026-12-07",
-        "rsi": 69.67,
-        "disparity": 128.84,
-        "rvol": 0.94,
-        "turnover": 137909149200.0,
+        "close": 199000.0,
+        "change_pct": 3.27,
+        "data_date": "2026-12-08",
+        "rsi": 74.29,
+        "disparity": 138.27,
+        "rvol": 0.83,
+        "turnover": 142040827000.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2102,13 +2874,13 @@
       {
         "code": "437730",
         "name": "삼현",
-        "close": 60700.0,
-        "change_pct": -0.82,
-        "data_date": "2026-12-07",
-        "rsi": 57.34,
-        "disparity": 109.02,
-        "rvol": 1.02,
-        "turnover": 57891896600.0,
+        "close": 61200.0,
+        "change_pct": -0.33,
+        "data_date": "2026-12-08",
+        "rsi": 57.84,
+        "disparity": 107.36,
+        "rvol": 1.0,
+        "turnover": 58034185200.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2139,93 +2911,15 @@
         "turnover_increase": true
       },
       {
-        "code": "068760",
-        "name": "셀트리온제약",
-        "close": 40300.0,
-        "change_pct": -1.1,
-        "data_date": "2026-12-07",
-        "rsi": 48.03,
-        "disparity": 97.9,
-        "rvol": 0.47,
-        "turnover": 1594751600.0,
-        "score": 5,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "232140",
-        "name": "와이씨",
-        "close": 13510.0,
-        "change_pct": -5.92,
-        "data_date": "2026-12-07",
-        "rsi": 48.1,
-        "disparity": 96.4,
-        "rvol": 0.26,
-        "turnover": 6306211310.0,
-        "score": 5,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "356680",
-        "name": "엑스게이트",
-        "close": 32500.0,
-        "change_pct": 2.69,
-        "data_date": "2026-12-07",
-        "rsi": 85.5,
-        "disparity": 196.0,
-        "rvol": 1.75,
-        "turnover": 251459877500.0,
+        "code": "218410",
+        "name": "RFHIC",
+        "close": 70200.0,
+        "change_pct": 6.04,
+        "data_date": "2026-12-08",
+        "rsi": 59.87,
+        "disparity": 114.91,
+        "rvol": 1.55,
+        "turnover": 75374020800.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2253,18 +2947,447 @@
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "043260",
+        "name": "성호전자",
+        "close": 20700.0,
+        "change_pct": 0.24,
+        "data_date": "2026-12-08",
+        "rsi": 42.6,
+        "disparity": 87.95,
+        "rvol": 0.42,
+        "turnover": 24064184700.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "003380",
+        "name": "하림지주",
+        "close": 13450.0,
+        "change_pct": 4.51,
+        "data_date": "2026-12-08",
+        "rsi": 71.77,
+        "disparity": 121.65,
+        "rvol": 3.7,
+        "turnover": 36097002400.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "950260",
+        "name": "인제니아테라퓨틱스(Reg.S)",
+        "close": 29650.0,
+        "change_pct": 0.68,
+        "data_date": "2026-12-08",
+        "rsi": 59.66,
+        "disparity": 114.4,
+        "rvol": 0.94,
+        "turnover": 13038972950.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "036540",
+        "name": "SFA반도체",
+        "close": 8160.0,
+        "change_pct": 1.24,
+        "data_date": "2026-12-08",
+        "rsi": 46.97,
+        "disparity": 94.8,
+        "rvol": 0.33,
+        "turnover": 11283958080.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "491000",
+        "name": "리브스메드",
+        "close": 47650.0,
+        "change_pct": 2.69,
+        "data_date": "2026-12-08",
+        "rsi": 58.03,
+        "disparity": 112.69,
+        "rvol": 0.93,
+        "turnover": 18081507250.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "356860",
+        "name": "티엘비",
+        "close": 43800.0,
+        "change_pct": 5.29,
+        "data_date": "2026-12-08",
+        "rsi": 53.48,
+        "disparity": 105.02,
+        "rvol": 0.95,
+        "turnover": 47846725800.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "356680",
+        "name": "엑스게이트",
+        "close": 32600.0,
+        "change_pct": -4.12,
+        "data_date": "2026-12-08",
+        "rsi": 81.23,
+        "disparity": 185.15,
+        "rvol": 0.88,
+        "turnover": 137661976000.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "090710",
+        "name": "휴림로봇",
+        "close": 7700.0,
+        "change_pct": 5.48,
+        "data_date": "2026-12-08",
+        "rsi": 65.64,
+        "disparity": 126.36,
+        "rvol": 1.58,
+        "turnover": 75754378700.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "121600",
+        "name": "나노신소재",
+        "close": 73200.0,
+        "change_pct": 2.95,
+        "data_date": "2026-12-08",
+        "rsi": 55.29,
+        "disparity": 105.06,
+        "rvol": 1.01,
+        "turnover": 16225146000.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "476830",
+        "name": "알지노믹스",
+        "close": 30350.0,
+        "change_pct": 6.68,
+        "data_date": "2026-12-08",
+        "rsi": 65.17,
+        "disparity": 124.7,
+        "rvol": 1.55,
+        "turnover": 17457623500.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "281740",
+        "name": "레이크머티리얼즈",
+        "close": 13290.0,
+        "change_pct": 19.19,
+        "data_date": "2026-12-08",
+        "rsi": 60.02,
+        "disparity": 119.65,
+        "rvol": 2.92,
+        "turnover": 23984675640.0,
+        "score": 5,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
         "turnover_increase": true
       },
       {
         "code": "456160",
         "name": "지투지바이오",
-        "close": 51900.0,
-        "change_pct": -1.7,
-        "data_date": "2026-12-07",
-        "rsi": 67.41,
-        "disparity": 124.27,
-        "rvol": 1.31,
-        "turnover": 21361365300.0,
+        "close": 50500.0,
+        "change_pct": 3.7,
+        "data_date": "2026-12-08",
+        "rsi": 63.16,
+        "disparity": 119.11,
+        "rvol": 1.38,
+        "turnover": 22427807500.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2297,13 +3420,13 @@
       {
         "code": "083450",
         "name": "GST",
-        "close": 46700.0,
-        "change_pct": -1.48,
-        "data_date": "2026-12-07",
-        "rsi": 54.84,
-        "disparity": 106.65,
-        "rvol": 2.86,
-        "turnover": 31018186700.0,
+        "close": 45650.0,
+        "change_pct": -0.65,
+        "data_date": "2026-12-08",
+        "rsi": 52.54,
+        "disparity": 103.34,
+        "rvol": 2.01,
+        "turnover": 21661838000.0,
         "score": 5,
         "tier": null,
         "matched": [
@@ -2334,15 +3457,15 @@
         "turnover_increase": true
       },
       {
-        "code": "323280",
-        "name": "태성",
-        "close": 48000.0,
-        "change_pct": -6.43,
-        "data_date": "2026-12-07",
-        "rsi": 48.5,
-        "disparity": 100.72,
-        "rvol": 1.75,
-        "turnover": 27715152000.0,
+        "code": "036930",
+        "name": "주성엔지니어링",
+        "close": 154100.0,
+        "change_pct": 4.97,
+        "data_date": "2026-12-08",
+        "rsi": 47.22,
+        "disparity": 98.79,
+        "rvol": 0.67,
+        "turnover": 165696179100.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2351,12 +3474,43 @@
             "points": 1
           },
           {
-            "label": "MA60 상승",
+            "label": "RSI 35~50",
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "086520",
+        "name": "에코프로",
+        "close": 75100.0,
+        "change_pct": 7.75,
+        "data_date": "2026-12-08",
+        "rsi": 53.42,
+        "disparity": 106.84,
+        "rvol": 1.61,
+        "turnover": 91254986300.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
             "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
           },
           {
             "label": "거래대금 증가",
@@ -2365,32 +3519,67 @@
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
         "rsi_upcross": false,
-        "disparity_bottom_turn": false,
+        "disparity_bottom_turn": true,
         "rvol_high": false,
         "turnover_increase": true
       },
       {
-        "code": "328130",
-        "name": "루닛",
-        "close": 16030.0,
-        "change_pct": 0.31,
-        "data_date": "2026-12-07",
-        "rsi": 51.55,
-        "disparity": 99.0,
-        "rvol": 0.46,
-        "turnover": 16634170700.0,
-        "score": 5,
+        "code": "247540",
+        "name": "에코프로비엠",
+        "close": 96900.0,
+        "change_pct": 10.36,
+        "data_date": "2026-12-08",
+        "rsi": 54.99,
+        "disparity": 109.31,
+        "rvol": 1.84,
+        "turnover": 74772400500.0,
+        "score": 4,
         "tier": null,
         "matched": [
           {
-            "label": "정배열 (MA5>MA20>MA60)",
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
             "points": 2
           },
           {
-            "label": "MA60 상승",
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "240810",
+        "name": "원익IPS",
+        "close": 72600.0,
+        "change_pct": 2.98,
+        "data_date": "2026-12-08",
+        "rsi": 45.87,
+        "disparity": 101.03,
+        "rvol": 0.56,
+        "turnover": 31380841800.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
             "points": 1
           },
           {
@@ -2398,25 +3587,60 @@
             "points": 2
           }
         ],
-        "ma_aligned": true,
-        "ma_mid_rising": false,
-        "ma_long_rising": true,
-        "rsi_zone": false,
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": true,
         "rvol_high": false,
         "turnover_increase": false
+      },
+      {
+        "code": "039030",
+        "name": "이오테크닉스",
+        "close": 299000.0,
+        "change_pct": 0.84,
+        "data_date": "2026-12-08",
+        "rsi": 41.8,
+        "disparity": 94.34,
+        "rvol": 1.13,
+        "turnover": 36326407000.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
       },
       {
         "code": "298380",
         "name": "에이비엘바이오",
-        "close": 46250.0,
-        "change_pct": 3.12,
-        "data_date": "2026-12-07",
-        "rsi": 56.01,
-        "disparity": 112.91,
-        "rvol": 2.04,
-        "turnover": 47714922500.0,
+        "close": 49550.0,
+        "change_pct": 7.48,
+        "data_date": "2026-12-08",
+        "rsi": 60.41,
+        "disparity": 119.18,
+        "rvol": 3.13,
+        "turnover": 89352821300.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2443,15 +3667,85 @@
         "turnover_increase": true
       },
       {
-        "code": "145020",
-        "name": "휴젤",
-        "close": 196200.0,
-        "change_pct": 0.93,
-        "data_date": "2026-12-07",
-        "rsi": 46.78,
-        "disparity": 97.51,
-        "rvol": 0.26,
-        "turnover": 2452500000.0,
+        "code": "095340",
+        "name": "ISC",
+        "close": 119100.0,
+        "change_pct": 0.59,
+        "data_date": "2026-12-08",
+        "rsi": 41.55,
+        "disparity": 90.34,
+        "rvol": 1.35,
+        "turnover": 26637429600.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "347850",
+        "name": "디앤디파마텍",
+        "close": 39600.0,
+        "change_pct": 3.26,
+        "data_date": "2026-12-08",
+        "rsi": 49.38,
+        "disparity": 101.76,
+        "rvol": 1.42,
+        "turnover": 41818906800.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "178320",
+        "name": "서진시스템",
+        "close": 30450.0,
+        "change_pct": 5.73,
+        "data_date": "2026-12-08",
+        "rsi": 46.77,
+        "disparity": 96.88,
+        "rvol": 0.8,
+        "turnover": 27733433700.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2478,155 +3772,15 @@
         "turnover_increase": false
       },
       {
-        "code": "041510",
-        "name": "에스엠",
-        "close": 91100.0,
-        "change_pct": -1.83,
-        "data_date": "2026-12-07",
-        "rsi": 50.82,
-        "disparity": 100.52,
-        "rvol": 0.22,
-        "turnover": 5581514800.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "218410",
-        "name": "RFHIC",
-        "close": 66000.0,
-        "change_pct": -0.3,
-        "data_date": "2026-12-07",
-        "rsi": 56.69,
-        "disparity": 109.84,
-        "rvol": 0.79,
-        "turnover": 36439722000.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "035900",
-        "name": "JYP Ent.",
-        "close": 47950.0,
-        "change_pct": 1.16,
-        "data_date": "2026-12-07",
-        "rsi": 55.39,
-        "disparity": 102.57,
-        "rvol": 0.25,
-        "turnover": 10155138700.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "950260",
-        "name": "인제니아테라퓨틱스(Reg.S)",
-        "close": 30075.0,
-        "change_pct": -5.28,
-        "data_date": "2026-12-07",
-        "rsi": 60.93,
-        "disparity": 118.02,
-        "rvol": 0.42,
-        "turnover": 5607333375.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "293490",
-        "name": "카카오게임즈",
-        "close": 12080.0,
-        "change_pct": 2.46,
-        "data_date": "2026-12-07",
-        "rsi": 50.05,
-        "disparity": 98.27,
-        "rvol": 0.27,
-        "turnover": 1736403360.0,
+        "code": "084370",
+        "name": "유진테크",
+        "close": 78800.0,
+        "change_pct": 3.01,
+        "data_date": "2026-12-08",
+        "rsi": 44.46,
+        "disparity": 102.36,
+        "rvol": 0.61,
+        "turnover": 11472255600.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2635,7 +3789,7 @@
             "points": 1
           },
           {
-            "label": "MA60 상승",
+            "label": "RSI 35~50",
             "points": 1
           },
           {
@@ -2645,8 +3799,183 @@
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "087010",
+        "name": "펩트론",
+        "close": 75800.0,
+        "change_pct": -10.82,
+        "data_date": "2026-12-08",
+        "rsi": 35.3,
+        "disparity": 84.48,
+        "rvol": 10.37,
+        "turnover": 236117303200.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "RVOL>=2",
+            "points": 2
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": true,
+        "turnover_increase": true
+      },
+      {
+        "code": "035900",
+        "name": "JYP Ent.",
+        "close": 47450.0,
+        "change_pct": -1.25,
+        "data_date": "2026-12-08",
+        "rsi": 54.19,
+        "disparity": 100.66,
+        "rvol": 0.34,
+        "turnover": 13940145700.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "정배열 (MA5>MA20>MA60)",
+            "points": 2
+          },
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          }
+        ],
+        "ma_aligned": true,
+        "ma_mid_rising": true,
         "ma_long_rising": true,
         "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "214370",
+        "name": "케어젠",
+        "close": 27100.0,
+        "change_pct": 2.07,
+        "data_date": "2026-12-08",
+        "rsi": 42.47,
+        "disparity": 97.38,
+        "rvol": 0.77,
+        "turnover": 1908869800.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "131970",
+        "name": "두산테스나",
+        "close": 68400.0,
+        "change_pct": 3.01,
+        "data_date": "2026-12-08",
+        "rsi": 45.82,
+        "disparity": 98.99,
+        "rvol": 0.88,
+        "turnover": 18922244400.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "089030",
+        "name": "테크윙",
+        "close": 34550.0,
+        "change_pct": 1.77,
+        "data_date": "2026-12-08",
+        "rsi": 46.24,
+        "disparity": 96.63,
+        "rvol": 0.48,
+        "turnover": 7339905650.0,
+        "score": 4,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": true,
         "rvol_high": false,
@@ -2655,13 +3984,13 @@
       {
         "code": "086450",
         "name": "동국제약",
-        "close": 26650.0,
-        "change_pct": -1.66,
-        "data_date": "2026-12-07",
-        "rsi": 57.5,
-        "disparity": 104.59,
-        "rvol": 0.38,
-        "turnover": 5567797950.0,
+        "close": 26400.0,
+        "change_pct": -0.75,
+        "data_date": "2026-12-08",
+        "rsi": 57.37,
+        "disparity": 103.29,
+        "rvol": 0.92,
+        "turnover": 13766227200.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2688,15 +4017,15 @@
         "turnover_increase": false
       },
       {
-        "code": "491000",
-        "name": "리브스메드",
-        "close": 47200.0,
-        "change_pct": -0.53,
-        "data_date": "2026-12-07",
-        "rsi": 57.49,
-        "disparity": 113.45,
-        "rvol": 0.37,
-        "turnover": 7561487200.0,
+        "code": "195940",
+        "name": "HK이노엔",
+        "close": 40900.0,
+        "change_pct": 1.87,
+        "data_date": "2026-12-08",
+        "rsi": 62.12,
+        "disparity": 105.42,
+        "rvol": 0.57,
+        "turnover": 2806353500.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2725,13 +4054,13 @@
       {
         "code": "035760",
         "name": "CJ ENM",
-        "close": 52100.0,
-        "change_pct": -0.95,
-        "data_date": "2026-12-07",
-        "rsi": 57.78,
-        "disparity": 107.92,
-        "rvol": 0.24,
-        "turnover": 2172517900.0,
+        "close": 48600.0,
+        "change_pct": -4.52,
+        "data_date": "2026-12-08",
+        "rsi": 51.03,
+        "disparity": 99.84,
+        "rvol": 0.82,
+        "turnover": 6902755200.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2758,15 +4087,15 @@
         "turnover_increase": false
       },
       {
-        "code": "356860",
-        "name": "티엘비",
-        "close": 41850.0,
-        "change_pct": -3.57,
-        "data_date": "2026-12-07",
-        "rsi": 51.57,
-        "disparity": 102.12,
-        "rvol": 0.9,
-        "turnover": 42076115550.0,
+        "code": "328130",
+        "name": "루닛",
+        "close": 15580.0,
+        "change_pct": -1.02,
+        "data_date": "2026-12-08",
+        "rsi": 49.33,
+        "disparity": 96.66,
+        "rvol": 0.77,
+        "turnover": 26676621300.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2775,18 +4104,18 @@
             "points": 2
           },
           {
-            "label": "MA20 상승",
+            "label": "MA60 상승",
             "points": 1
           },
           {
-            "label": "MA60 상승",
+            "label": "RSI 35~50",
             "points": 1
           }
         ],
         "ma_aligned": true,
-        "ma_mid_rising": true,
+        "ma_mid_rising": false,
         "ma_long_rising": true,
-        "rsi_zone": false,
+        "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
@@ -2795,118 +4124,13 @@
       {
         "code": "100790",
         "name": "미래에셋벤처투자",
-        "close": 18600.0,
-        "change_pct": -6.3,
-        "data_date": "2026-12-07",
-        "rsi": 57.65,
-        "disparity": 116.44,
-        "rvol": 0.26,
-        "turnover": 15134224800.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "251970",
-        "name": "펌텍코리아",
-        "close": 77100.0,
-        "change_pct": -0.52,
-        "data_date": "2026-12-07",
-        "rsi": 53.85,
-        "disparity": 99.99,
-        "rvol": 0.37,
-        "turnover": 2410223100.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "253450",
-        "name": "스튜디오드래곤",
-        "close": 30450.0,
-        "change_pct": -0.81,
-        "data_date": "2026-12-07",
-        "rsi": 55.48,
-        "disparity": 103.69,
-        "rvol": 0.32,
-        "turnover": 3827625900.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "032500",
-        "name": "케이엠더블유",
-        "close": 21700.0,
-        "change_pct": -1.59,
-        "data_date": "2026-12-07",
-        "rsi": 53.18,
-        "disparity": 103.3,
-        "rvol": 0.9,
-        "turnover": 6654391800.0,
+        "close": 18500.0,
+        "change_pct": 1.15,
+        "data_date": "2026-12-08",
+        "rsi": 56.91,
+        "disparity": 113.48,
+        "rvol": 0.48,
+        "turnover": 28514216500.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -2935,48 +4159,13 @@
       {
         "code": "122870",
         "name": "와이지엔터테인먼트",
-        "close": 48150.0,
-        "change_pct": -0.72,
-        "data_date": "2026-12-07",
-        "rsi": 55.33,
-        "disparity": 102.85,
-        "rvol": 0.18,
-        "turnover": 1628336700.0,
-        "score": 4,
-        "tier": null,
-        "matched": [
-          {
-            "label": "정배열 (MA5>MA20>MA60)",
-            "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "121600",
-        "name": "나노신소재",
-        "close": 71100.0,
-        "change_pct": -6.45,
-        "data_date": "2026-12-07",
-        "rsi": 53.54,
-        "disparity": 102.71,
-        "rvol": 0.73,
-        "turnover": 11169596700.0,
+        "close": 46900.0,
+        "change_pct": -2.19,
+        "data_date": "2026-12-08",
+        "rsi": 52.03,
+        "disparity": 99.42,
+        "rvol": 0.53,
+        "turnover": 4524020900.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -3005,13 +4194,13 @@
       {
         "code": "099320",
         "name": "쎄트렉아이",
-        "close": 78200.0,
-        "change_pct": -2.86,
-        "data_date": "2026-12-07",
-        "rsi": 57.81,
-        "disparity": 110.5,
-        "rvol": 0.77,
-        "turnover": 4703886400.0,
+        "close": 80800.0,
+        "change_pct": 2.93,
+        "data_date": "2026-12-08",
+        "rsi": 59.95,
+        "disparity": 112.35,
+        "rvol": 0.79,
+        "turnover": 5033678400.0,
         "score": 4,
         "tier": null,
         "matched": [
@@ -3038,190 +4227,50 @@
         "turnover_increase": false
       },
       {
-        "code": "090710",
-        "name": "휴림로봇",
-        "close": 6900.0,
-        "change_pct": 3.14,
-        "data_date": "2026-12-07",
-        "rsi": 59.49,
-        "disparity": 116.66,
-        "rvol": 0.23,
-        "turnover": 9140409300.0,
+        "code": "166090",
+        "name": "하나머티리얼즈",
+        "close": 42600.0,
+        "change_pct": 1.31,
+        "data_date": "2026-12-08",
+        "rsi": 46.6,
+        "disparity": 98.82,
+        "rvol": 0.62,
+        "turnover": 3325483800.0,
         "score": 4,
         "tier": null,
         "matched": [
           {
-            "label": "정배열 (MA5>MA20>MA60)",
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
             "points": 2
-          },
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": true,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "310210",
-        "name": "보로노이",
-        "close": 159600.0,
-        "change_pct": 5.21,
-        "data_date": "2026-12-07",
-        "rsi": 66.07,
-        "disparity": 128.4,
-        "rvol": 1.4,
-        "turnover": 24288247200.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "거래대금 증가",
-            "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": true
-      },
-      {
-        "code": "043260",
-        "name": "성호전자",
-        "close": 20450.0,
-        "change_pct": -3.08,
-        "data_date": "2026-12-07",
-        "rsi": 42.16,
-        "disparity": 87.03,
-        "rvol": 0.34,
-        "turnover": 19054267050.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
+        "ma_long_rising": false,
         "rsi_zone": true,
         "rsi_upcross": false,
-        "disparity_bottom_turn": false,
+        "disparity_bottom_turn": true,
         "rvol_high": false,
         "turnover_increase": false
       },
       {
-        "code": "036540",
-        "name": "SFA반도체",
-        "close": 8020.0,
-        "change_pct": -2.91,
-        "data_date": "2026-12-07",
-        "rsi": 46.1,
-        "disparity": 93.45,
-        "rvol": 0.26,
-        "turnover": 9531497320.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "003380",
-        "name": "하림지주",
-        "close": 11870.0,
-        "change_pct": 6.17,
-        "data_date": "2026-12-07",
-        "rsi": 60.08,
-        "disparity": 108.81,
-        "rvol": 1.12,
-        "turnover": 6801616830.0,
-        "score": 3,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          },
-          {
-            "label": "거래대금 증가",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": true
-      },
-      {
-        "code": "096530",
-        "name": "씨젠",
-        "close": 26650.0,
-        "change_pct": 5.34,
-        "data_date": "2026-12-07",
-        "rsi": 47.55,
-        "disparity": 106.43,
-        "rvol": 1.37,
-        "turnover": 9370673000.0,
+        "code": "196170",
+        "name": "알테오젠",
+        "close": 182800.0,
+        "change_pct": 1.5,
+        "data_date": "2026-12-08",
+        "rsi": 46.21,
+        "disparity": 102.55,
+        "rvol": 1.13,
+        "turnover": 98518414800.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3248,15 +4297,15 @@
         "turnover_increase": true
       },
       {
-        "code": "083650",
-        "name": "비에이치아이",
-        "close": 37400.0,
-        "change_pct": -2.09,
-        "data_date": "2026-12-07",
-        "rsi": 46.7,
-        "disparity": 102.42,
-        "rvol": 1.08,
-        "turnover": 8307138400.0,
+        "code": "078600",
+        "name": "대주전자재료",
+        "close": 104200.0,
+        "change_pct": 6.33,
+        "data_date": "2026-12-08",
+        "rsi": 57.78,
+        "disparity": 114.64,
+        "rvol": 1.23,
+        "turnover": 36024336600.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3265,7 +4314,7 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "MA60 상승",
             "points": 1
           },
           {
@@ -3275,8 +4324,78 @@
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "323280",
+        "name": "태성",
+        "close": 51000.0,
+        "change_pct": 6.36,
+        "data_date": "2026-12-08",
+        "rsi": 51.89,
+        "disparity": 106.33,
+        "rvol": 1.82,
+        "turnover": 31551558000.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "056190",
+        "name": "SFA",
+        "close": 28800.0,
+        "change_pct": 5.11,
+        "data_date": "2026-12-08",
+        "rsi": 60.4,
+        "disparity": 112.32,
+        "rvol": 0.94,
+        "turnover": 3130358400.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
@@ -3285,13 +4404,13 @@
       {
         "code": "089970",
         "name": "브이엠",
-        "close": 36900.0,
-        "change_pct": -12.35,
-        "data_date": "2026-12-07",
-        "rsi": 46.31,
-        "disparity": 97.9,
-        "rvol": 1.93,
-        "turnover": 48501433800.0,
+        "close": 37550.0,
+        "change_pct": 0.54,
+        "data_date": "2026-12-08",
+        "rsi": 46.7,
+        "disparity": 99.03,
+        "rvol": 1.28,
+        "turnover": 33198368050.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3318,15 +4437,85 @@
         "turnover_increase": true
       },
       {
-        "code": "214150",
-        "name": "클래시스",
-        "close": 22400.0,
-        "change_pct": 0.67,
-        "data_date": "2026-12-07",
-        "rsi": 41.82,
-        "disparity": 98.1,
-        "rvol": 0.22,
-        "turnover": 1820515200.0,
+        "code": "251970",
+        "name": "펌텍코리아",
+        "close": 74500.0,
+        "change_pct": -2.61,
+        "data_date": "2026-12-08",
+        "rsi": 49.84,
+        "disparity": 96.17,
+        "rvol": 0.83,
+        "turnover": 4759805000.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "295310",
+        "name": "에이치브이엠",
+        "close": 66200.0,
+        "change_pct": 3.12,
+        "data_date": "2026-12-08",
+        "rsi": 59.36,
+        "disparity": 121.23,
+        "rvol": 0.99,
+        "turnover": 14852830600.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "MA60 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "028300",
+        "name": "HLB",
+        "close": 28900.0,
+        "change_pct": 1.4,
+        "data_date": "2026-12-08",
+        "rsi": 41.92,
+        "disparity": 100.36,
+        "rvol": 0.97,
+        "turnover": 15231773900.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3349,15 +4538,232 @@
         "turnover_increase": false
       },
       {
-        "code": "195940",
-        "name": "HK이노엔",
-        "close": 39600.0,
-        "change_pct": 0.64,
-        "data_date": "2026-12-07",
-        "rsi": 56.09,
-        "disparity": 102.8,
-        "rvol": 0.28,
-        "turnover": 1341687600.0,
+        "code": "357780",
+        "name": "솔브레인",
+        "close": 254000.0,
+        "change_pct": 3.46,
+        "data_date": "2026-12-08",
+        "rsi": 44.64,
+        "disparity": 97.39,
+        "rvol": 0.73,
+        "turnover": 6059424000.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "080220",
+        "name": "제주반도체",
+        "close": 54300.0,
+        "change_pct": 5.23,
+        "data_date": "2026-12-08",
+        "rsi": 47.63,
+        "disparity": 101.07,
+        "rvol": 0.51,
+        "turnover": 27476180100.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "131290",
+        "name": "티에스이",
+        "close": 163500.0,
+        "change_pct": 3.48,
+        "data_date": "2026-12-08",
+        "rsi": 41.25,
+        "disparity": 89.2,
+        "rvol": 0.68,
+        "turnover": 17621212500.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "067310",
+        "name": "하나마이크론",
+        "close": 23800.0,
+        "change_pct": 1.93,
+        "data_date": "2026-12-08",
+        "rsi": 42.51,
+        "disparity": 98.41,
+        "rvol": 0.4,
+        "turnover": 13059678800.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "140860",
+        "name": "파크시스템스",
+        "close": 187100.0,
+        "change_pct": 1.14,
+        "data_date": "2026-12-08",
+        "rsi": 43.69,
+        "disparity": 98.51,
+        "rvol": 0.87,
+        "turnover": 5598219100.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "290650",
+        "name": "엘앤씨바이오",
+        "close": 21350.0,
+        "change_pct": 2.89,
+        "data_date": "2026-12-08",
+        "rsi": 38.17,
+        "disparity": 99.07,
+        "rvol": 0.76,
+        "turnover": 6749717100.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "039200",
+        "name": "오스코텍",
+        "close": 31700.0,
+        "change_pct": 3.43,
+        "data_date": "2026-12-08",
+        "rsi": 43.68,
+        "disparity": 94.58,
+        "rvol": 1.03,
+        "turnover": 6023919300.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "241710",
+        "name": "코스메카코리아",
+        "close": 114100.0,
+        "change_pct": -2.23,
+        "data_date": "2026-12-08",
+        "rsi": 52.1,
+        "disparity": 101.56,
+        "rvol": 0.73,
+        "turnover": 9317976500.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3380,15 +4786,46 @@
         "turnover_increase": false
       },
       {
+        "code": "204270",
+        "name": "제이앤티씨",
+        "close": 16660.0,
+        "change_pct": 5.58,
+        "data_date": "2026-12-08",
+        "rsi": 47.67,
+        "disparity": 99.09,
+        "rvol": 0.39,
+        "turnover": 3883679240.0,
+        "score": 3,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "이격도 저점->상승",
+            "points": 2
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": true,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
         "code": "093320",
         "name": "케이아이엔엑스",
-        "close": 174300.0,
-        "change_pct": 0.23,
-        "data_date": "2026-12-07",
-        "rsi": 64.77,
-        "disparity": 100.65,
-        "rvol": 0.27,
-        "turnover": 489783000.0,
+        "close": 174100.0,
+        "change_pct": 0.17,
+        "data_date": "2026-12-08",
+        "rsi": 66.25,
+        "disparity": 100.57,
+        "rvol": 0.38,
+        "turnover": 659142600.0,
         "score": 3,
         "tier": null,
         "matched": [
@@ -3411,232 +4848,15 @@
         "turnover_increase": false
       },
       {
-        "code": "086520",
-        "name": "에코프로",
-        "close": 69500.0,
-        "change_pct": -1.97,
-        "data_date": "2026-12-07",
-        "rsi": 47.78,
-        "disparity": 99.56,
-        "rvol": 0.75,
-        "turnover": 38367544500.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "000250",
-        "name": "삼천당제약",
-        "close": 186300.0,
-        "change_pct": -1.95,
-        "data_date": "2026-12-07",
-        "rsi": 54.32,
-        "disparity": 108.68,
-        "rvol": 0.47,
-        "turnover": 16754890500.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "MA60 상승",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "196170",
-        "name": "알테오젠",
-        "close": 181300.0,
-        "change_pct": -0.98,
-        "data_date": "2026-12-07",
-        "rsi": 44.58,
-        "disparity": 101.9,
-        "rvol": 0.45,
-        "turnover": 39341193500.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "222800",
-        "name": "심텍",
-        "close": 107200.0,
-        "change_pct": -5.47,
-        "data_date": "2026-12-07",
-        "rsi": 46.93,
-        "disparity": 96.56,
-        "rvol": 0.95,
-        "turnover": 110074139200.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "247540",
-        "name": "에코프로비엠",
-        "close": 87200.0,
-        "change_pct": -3.11,
-        "data_date": "2026-12-07",
-        "rsi": 47.09,
-        "disparity": 99.28,
-        "rvol": 0.61,
-        "turnover": 21802180000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "058470",
-        "name": "리노공업",
-        "close": 52500.0,
-        "change_pct": -1.5,
-        "data_date": "2026-12-07",
-        "rsi": 48.45,
-        "disparity": 104.2,
-        "rvol": 0.61,
-        "turnover": 19079550000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "036930",
-        "name": "주성엔지니어링",
-        "close": 147500.0,
-        "change_pct": -6.41,
-        "data_date": "2026-12-07",
-        "rsi": 44.86,
-        "disparity": 94.62,
-        "rvol": 0.6,
-        "turnover": 140394925000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
         "code": "108490",
         "name": "로보티즈",
-        "close": 266500.0,
-        "change_pct": -1.11,
-        "data_date": "2026-12-07",
-        "rsi": 50.05,
-        "disparity": 101.49,
+        "close": 281500.0,
+        "change_pct": 4.07,
+        "data_date": "2026-12-08",
+        "rsi": 53.66,
+        "disparity": 105.84,
         "rvol": 1.11,
-        "turnover": 107615098500.0,
+        "turnover": 115636822000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3659,15 +4879,15 @@
         "turnover_increase": true
       },
       {
-        "code": "031980",
-        "name": "피에스케이홀딩스",
-        "close": 133200.0,
-        "change_pct": -7.11,
-        "data_date": "2026-12-07",
-        "rsi": 46.15,
-        "disparity": 98.5,
-        "rvol": 0.53,
-        "turnover": 13898221200.0,
+        "code": "000250",
+        "name": "삼천당제약",
+        "close": 196800.0,
+        "change_pct": 4.29,
+        "data_date": "2026-12-08",
+        "rsi": 58.88,
+        "disparity": 114.11,
+        "rvol": 0.78,
+        "turnover": 29698694400.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3676,14 +4896,14 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "MA60 상승",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
@@ -3692,75 +4912,13 @@
       {
         "code": "403870",
         "name": "HPSP",
-        "close": 41200.0,
-        "change_pct": -0.96,
-        "data_date": "2026-12-07",
-        "rsi": 48.8,
-        "disparity": 103.1,
-        "rvol": 0.37,
-        "turnover": 29695888800.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "240810",
-        "name": "원익IPS",
-        "close": 70600.0,
-        "change_pct": -3.29,
-        "data_date": "2026-12-07",
-        "rsi": 44.38,
-        "disparity": 98.58,
-        "rvol": 0.29,
-        "turnover": 16305140600.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "039030",
-        "name": "이오테크닉스",
-        "close": 299000.0,
-        "change_pct": -3.24,
-        "data_date": "2026-12-07",
-        "rsi": 41.84,
-        "disparity": 93.73,
-        "rvol": 0.39,
-        "turnover": 12352288000.0,
+        "close": 41650.0,
+        "change_pct": 2.21,
+        "data_date": "2026-12-08",
+        "rsi": 49.5,
+        "disparity": 103.59,
+        "rvol": 0.53,
+        "turnover": 43304587900.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3785,13 +4943,13 @@
       {
         "code": "214450",
         "name": "파마리서치",
-        "close": 248500.0,
-        "change_pct": -2.55,
-        "data_date": "2026-12-07",
-        "rsi": 40.43,
-        "disparity": 94.0,
-        "rvol": 0.44,
-        "turnover": 9643539500.0,
+        "close": 252500.0,
+        "change_pct": -1.17,
+        "data_date": "2026-12-08",
+        "rsi": 44.27,
+        "disparity": 95.33,
+        "rvol": 0.88,
+        "turnover": 20037390000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3814,15 +4972,15 @@
         "turnover_increase": false
       },
       {
-        "code": "226950",
-        "name": "올릭스",
-        "close": 109900.0,
-        "change_pct": -0.09,
-        "data_date": "2026-12-07",
-        "rsi": 62.83,
-        "disparity": 120.78,
-        "rvol": 0.81,
-        "turnover": 18467815800.0,
+        "code": "141080",
+        "name": "리가켐바이오",
+        "close": 66800.0,
+        "change_pct": 4.21,
+        "data_date": "2026-12-08",
+        "rsi": 54.89,
+        "disparity": 109.92,
+        "rvol": 1.64,
+        "turnover": 34672874000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3831,29 +4989,29 @@
             "points": 1
           },
           {
-            "label": "MA60 상승",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": true,
+        "ma_long_rising": false,
         "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "010170",
         "name": "대한광통신",
-        "close": 14830.0,
-        "change_pct": 5.1,
-        "data_date": "2026-12-07",
-        "rsi": 56.61,
-        "disparity": 108.29,
-        "rvol": 0.7,
-        "turnover": 47439864960.0,
+        "close": 15400.0,
+        "change_pct": 1.05,
+        "data_date": "2026-12-08",
+        "rsi": 58.5,
+        "disparity": 110.84,
+        "rvol": 0.8,
+        "turnover": 58398601800.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3878,13 +5036,44 @@
       {
         "code": "319660",
         "name": "피에스케이",
-        "close": 83100.0,
-        "change_pct": -5.14,
-        "data_date": "2026-12-07",
-        "rsi": 43.75,
-        "disparity": 96.9,
+        "close": 83000.0,
+        "change_pct": -0.36,
+        "data_date": "2026-12-08",
+        "rsi": 43.17,
+        "disparity": 96.81,
+        "rvol": 1.06,
+        "turnover": 25845370000.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "030530",
+        "name": "원익홀딩스",
+        "close": 30450.0,
+        "change_pct": 4.46,
+        "data_date": "2026-12-08",
+        "rsi": 50.97,
+        "disparity": 98.03,
         "rvol": 0.51,
-        "turnover": 12401013000.0,
+        "turnover": 71283724050.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3893,14 +5082,14 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "MA60 상승",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
+        "ma_long_rising": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
@@ -3909,13 +5098,13 @@
       {
         "code": "064760",
         "name": "티씨케이",
-        "close": 174300.0,
-        "change_pct": -1.64,
-        "data_date": "2026-12-07",
-        "rsi": 46.17,
-        "disparity": 100.21,
-        "rvol": 0.35,
-        "turnover": 3791896500.0,
+        "close": 180300.0,
+        "change_pct": 2.79,
+        "data_date": "2026-12-08",
+        "rsi": 48.51,
+        "disparity": 102.93,
+        "rvol": 0.6,
+        "turnover": 6513878400.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3938,15 +5127,15 @@
         "turnover_increase": false
       },
       {
-        "code": "178320",
-        "name": "서진시스템",
-        "close": 28750.0,
-        "change_pct": -6.35,
-        "data_date": "2026-12-07",
-        "rsi": 44.12,
-        "disparity": 91.75,
-        "rvol": 0.71,
-        "turnover": 22468815000.0,
+        "code": "257720",
+        "name": "실리콘투",
+        "close": 29200.0,
+        "change_pct": -3.79,
+        "data_date": "2026-12-08",
+        "rsi": 51.54,
+        "disparity": 106.84,
+        "rvol": 1.21,
+        "turnover": 37156328400.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3955,29 +5144,29 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "005290",
         "name": "동진쎄미켐",
-        "close": 35650.0,
-        "change_pct": -0.28,
-        "data_date": "2026-12-07",
-        "rsi": 49.04,
-        "disparity": 102.67,
-        "rvol": 0.6,
-        "turnover": 6428087150.0,
+        "close": 36800.0,
+        "change_pct": 2.79,
+        "data_date": "2026-12-08",
+        "rsi": 51.51,
+        "disparity": 105.48,
+        "rvol": 0.98,
+        "turnover": 10763337600.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -3986,60 +5175,29 @@
             "points": 1
           },
           {
-            "label": "RSI 35~50",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
         "ma_mid_rising": true,
         "ma_long_rising": false,
-        "rsi_zone": true,
+        "rsi_zone": false,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "084370",
-        "name": "유진테크",
-        "close": 77000.0,
-        "change_pct": -4.35,
-        "data_date": "2026-12-07",
-        "rsi": 43.34,
-        "disparity": 100.15,
-        "rvol": 0.4,
-        "turnover": 7435659000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "095610",
         "name": "테스",
-        "close": 88300.0,
-        "change_pct": -7.15,
-        "data_date": "2026-12-07",
-        "rsi": 46.52,
-        "disparity": 102.87,
-        "rvol": 0.89,
-        "turnover": 24292831100.0,
+        "close": 89700.0,
+        "change_pct": 0.9,
+        "data_date": "2026-12-08",
+        "rsi": 46.8,
+        "disparity": 104.04,
+        "rvol": 0.9,
+        "turnover": 25101648000.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4064,13 +5222,13 @@
       {
         "code": "098460",
         "name": "고영",
-        "close": 24450.0,
-        "change_pct": -3.93,
-        "data_date": "2026-12-07",
-        "rsi": 48.47,
-        "disparity": 102.68,
-        "rvol": 0.56,
-        "turnover": 17597471850.0,
+        "close": 24800.0,
+        "change_pct": 1.22,
+        "data_date": "2026-12-08",
+        "rsi": 49.21,
+        "disparity": 103.59,
+        "rvol": 0.54,
+        "turnover": 17182779200.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4093,46 +5251,108 @@
         "turnover_increase": false
       },
       {
-        "code": "440110",
-        "name": "파두",
-        "close": 32100.0,
-        "change_pct": -6.0,
-        "data_date": "2026-12-07",
-        "rsi": 42.9,
-        "disparity": 100.14,
-        "rvol": 0.49,
-        "turnover": 10755779100.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "078600",
-        "name": "대주전자재료",
-        "close": 98800.0,
-        "change_pct": -3.61,
-        "data_date": "2026-12-07",
+        "code": "237690",
+        "name": "에스티팜",
+        "close": 83000.0,
+        "change_pct": 2.98,
+        "data_date": "2026-12-08",
         "rsi": 54.91,
-        "disparity": 110.13,
-        "rvol": 0.62,
-        "turnover": 16683368000.0,
+        "disparity": 107.17,
+        "rvol": 0.99,
+        "turnover": 7998129000.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "032820",
+        "name": "우리기술",
+        "close": 8820.0,
+        "change_pct": 0.0,
+        "data_date": "2026-12-08",
+        "rsi": 49.06,
+        "disparity": 102.56,
+        "rvol": 0.48,
+        "turnover": 7832706840.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "RSI 35~50",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": true,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": false
+      },
+      {
+        "code": "096530",
+        "name": "씨젠",
+        "close": 27950.0,
+        "change_pct": 3.14,
+        "data_date": "2026-12-08",
+        "rsi": 55.75,
+        "disparity": 110.87,
+        "rvol": 1.32,
+        "turnover": 9269310050.0,
+        "score": 2,
+        "tier": null,
+        "matched": [
+          {
+            "label": "MA20 상승",
+            "points": 1
+          },
+          {
+            "label": "거래대금 증가",
+            "points": 1
+          }
+        ],
+        "ma_aligned": false,
+        "ma_mid_rising": true,
+        "ma_long_rising": false,
+        "rsi_zone": false,
+        "rsi_upcross": false,
+        "disparity_bottom_turn": false,
+        "rvol_high": false,
+        "turnover_increase": true
+      },
+      {
+        "code": "293490",
+        "name": "카카오게임즈",
+        "close": 12350.0,
+        "change_pct": 1.23,
+        "data_date": "2026-12-08",
+        "rsi": 53.1,
+        "disparity": 100.17,
+        "rvol": 0.42,
+        "turnover": 2724595250.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4155,170 +5375,15 @@
         "turnover_increase": false
       },
       {
-        "code": "032820",
-        "name": "우리기술",
-        "close": 8810.0,
-        "change_pct": -3.08,
-        "data_date": "2026-12-07",
-        "rsi": 48.69,
-        "disparity": 102.94,
-        "rvol": 0.44,
-        "turnover": 7163340520.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "060370",
-        "name": "LS마린솔루션",
-        "close": 24750.0,
-        "change_pct": -0.2,
-        "data_date": "2026-12-07",
-        "rsi": 47.61,
-        "disparity": 101.06,
-        "rvol": 0.68,
-        "turnover": 1105978500.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "007390",
-        "name": "네이처셀",
-        "close": 19860.0,
-        "change_pct": -2.17,
-        "data_date": "2026-12-07",
-        "rsi": 39.53,
-        "disparity": 93.8,
-        "rvol": 1.18,
-        "turnover": 6333473160.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          },
-          {
-            "label": "거래대금 증가",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": false,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": true
-      },
-      {
-        "code": "140860",
-        "name": "파크시스템스",
-        "close": 186200.0,
-        "change_pct": -0.64,
-        "data_date": "2026-12-07",
-        "rsi": 43.17,
-        "disparity": 97.65,
-        "rvol": 0.26,
-        "turnover": 1608768000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "131970",
-        "name": "두산테스나",
-        "close": 66100.0,
-        "change_pct": -5.3,
-        "data_date": "2026-12-07",
-        "rsi": 44.3,
-        "disparity": 95.83,
-        "rvol": 0.69,
-        "turnover": 14464266400.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "089030",
-        "name": "테크윙",
-        "close": 33850.0,
-        "change_pct": -6.62,
-        "data_date": "2026-12-07",
-        "rsi": 44.92,
-        "disparity": 95.02,
-        "rvol": 0.49,
-        "turnover": 7211471700.0,
+        "code": "083650",
+        "name": "비에이치아이",
+        "close": 38100.0,
+        "change_pct": 0.66,
+        "data_date": "2026-12-08",
+        "rsi": 48.41,
+        "disparity": 104.05,
+        "rvol": 0.95,
+        "turnover": 7290930300.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4343,13 +5408,13 @@
       {
         "code": "347700",
         "name": "스피어",
-        "close": 22625.0,
-        "change_pct": 5.23,
-        "data_date": "2026-12-07",
-        "rsi": 54.86,
-        "disparity": 115.11,
-        "rvol": 0.49,
-        "turnover": 17503786000.0,
+        "close": 22700.0,
+        "change_pct": 0.44,
+        "data_date": "2026-12-08",
+        "rsi": 54.79,
+        "disparity": 113.28,
+        "rvol": 0.48,
+        "turnover": 17521085800.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4372,46 +5437,46 @@
         "turnover_increase": false
       },
       {
-        "code": "056190",
-        "name": "SFA",
-        "close": 27600.0,
-        "change_pct": 2.22,
-        "data_date": "2026-12-07",
-        "rsi": 56.58,
-        "disparity": 108.41,
-        "rvol": 0.39,
-        "turnover": 1216911600.0,
+        "code": "060370",
+        "name": "LS마린솔루션",
+        "close": 24950.0,
+        "change_pct": 0.6,
+        "data_date": "2026-12-08",
+        "rsi": 47.77,
+        "disparity": 101.94,
+        "rvol": 1.28,
+        "turnover": 2170774750.0,
         "score": 2,
         "tier": null,
         "matched": [
           {
-            "label": "MA20 상승",
+            "label": "RSI 35~50",
             "points": 1
           },
           {
-            "label": "MA60 상승",
+            "label": "거래대금 증가",
             "points": 1
           }
         ],
         "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": true,
-        "rsi_zone": false,
+        "ma_mid_rising": false,
+        "ma_long_rising": false,
+        "rsi_zone": true,
         "rsi_upcross": false,
         "disparity_bottom_turn": false,
         "rvol_high": false,
-        "turnover_increase": false
+        "turnover_increase": true
       },
       {
         "code": "420770",
         "name": "기가비스",
-        "close": 77900.0,
-        "change_pct": -5.8,
-        "data_date": "2026-12-07",
-        "rsi": 46.82,
-        "disparity": 102.36,
-        "rvol": 0.57,
-        "turnover": 4787188700.0,
+        "close": 81100.0,
+        "change_pct": 1.76,
+        "data_date": "2026-12-08",
+        "rsi": 49.23,
+        "disparity": 105.6,
+        "rvol": 0.72,
+        "turnover": 6222073100.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4436,13 +5501,13 @@
       {
         "code": "082920",
         "name": "비츠로셀",
-        "close": 21250.0,
-        "change_pct": -0.7,
-        "data_date": "2026-12-07",
-        "rsi": 45.46,
-        "disparity": 101.0,
-        "rvol": 0.49,
-        "turnover": 2454396250.0,
+        "close": 21900.0,
+        "change_pct": 2.34,
+        "data_date": "2026-12-08",
+        "rsi": 48.94,
+        "disparity": 103.94,
+        "rvol": 0.59,
+        "turnover": 3093922500.0,
         "score": 2,
         "tier": null,
         "matched": [
@@ -4463,70 +5528,8 @@
         "disparity_bottom_turn": false,
         "rvol_high": false,
         "turnover_increase": false
-      },
-      {
-        "code": "166090",
-        "name": "하나머티리얼즈",
-        "close": 41450.0,
-        "change_pct": -4.93,
-        "data_date": "2026-12-07",
-        "rsi": 45.18,
-        "disparity": 96.55,
-        "rvol": 0.63,
-        "turnover": 3281182000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "RSI 35~50",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": true,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": false
-      },
-      {
-        "code": "476830",
-        "name": "알지노믹스",
-        "close": 28700.0,
-        "change_pct": -2.55,
-        "data_date": "2026-12-07",
-        "rsi": 62.04,
-        "disparity": 120.39,
-        "rvol": 0.94,
-        "turnover": 9535288000.0,
-        "score": 2,
-        "tier": null,
-        "matched": [
-          {
-            "label": "MA20 상승",
-            "points": 1
-          },
-          {
-            "label": "거래대금 증가",
-            "points": 1
-          }
-        ],
-        "ma_aligned": false,
-        "ma_mid_rising": true,
-        "ma_long_rising": false,
-        "rsi_zone": false,
-        "rsi_upcross": false,
-        "disparity_bottom_turn": false,
-        "rvol_high": false,
-        "turnover_increase": true
       }
     ]
   },
-  "actual_data_date": "2026-12-07"
+  "actual_data_date": "2026-12-08"
 }
